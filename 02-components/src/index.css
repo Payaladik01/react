@@ -109,3 +109,13 @@ code {
   padding: 4px 8px;
   background: var(--code-bg);
 }
+.Card{
+  background-color:crimson;
+  margin: 20px;
+  padding:20px;
+}
+.Nav{
+  background-color:crimson;
+  margin: 20px;
+  padding:20px;
+}
